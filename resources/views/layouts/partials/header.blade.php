@@ -55,7 +55,6 @@
       const expanded = menuBtn.getAttribute('aria-expanded') === 'true';
       menuBtn.setAttribute('aria-expanded', !expanded);
 
-      // Toggle mobile menu visibility
       if (mobileMenu.classList.contains('hidden')) {
         mobileMenu.classList.remove('hidden');
         mobileMenu.style.maxHeight = mobileMenu.scrollHeight + 'px';
@@ -66,11 +65,8 @@
         }, 300);
       }
 
-      // Animate hamburger icon lines
       menuBtn.classList.toggle('open');
     });
-
-    // Hamburger icon animation styles
   </script>
 
   <style>
@@ -104,7 +100,6 @@
       top: 24px;
     }
 
-    /* Quando aberto */
     #menu-btn.open .hamburger-line:nth-child(1) {
       transform: translateY(6px) rotate(45deg);
     }
@@ -117,7 +112,6 @@
       transform: translateY(-6px) rotate(-45deg);
     }
 
-    /* Animação para menu mobile */
     #mobile-menu {
       max-height: 0;
       overflow: hidden;

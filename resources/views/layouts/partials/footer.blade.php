@@ -93,7 +93,6 @@
   </div>
 </footer>
 
-<!-- Animação fadeIn simples usando Tailwind + @keyframes (adicione no seu CSS) -->
 <style>
   @keyframes fadeIn {
     from {opacity: 0; transform: translateY(15px);}
